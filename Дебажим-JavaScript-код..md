@@ -19,5 +19,9 @@ c.	Сохраните конфигурацию
 10.	А зачем там калькулятор во вкладке дебага?..
 
 
-Видеообзор дебага в WebStorm - https://youtu.be/GzFyl2Ccjrw
+Видеообзор дебага в WebStorm - 
+
+[![Видеообзор дебага в WebStorm](https://img.youtube.com/vi/GzFyl2Ccjrw/0.jpg)](https://www.youtube.com/watch?v=GzFyl2Ccjrw)
+
+
 FAQ тут - https://github.com/NashaLeptaChallenge/nasha_lepta/issues/6
